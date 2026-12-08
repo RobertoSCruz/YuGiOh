@@ -18,9 +18,14 @@
         width: 100%;
     }
 
+    .slider {
+        position: relative;
+        padding-bottom: 90px;
+    }
+
     .btn-seta {
         position: absolute;
-        bottom: -13%
+        bottom: 0;
     }
 
     #btn-avancar {
